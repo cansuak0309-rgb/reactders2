@@ -1,0 +1,7 @@
+.cards{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: rgb(125, 125, 176);
+}
+
